@@ -6,8 +6,8 @@ using System.Diagnostics;
 // Coloque isso no início do seu app (ex: no Program.cs ou no construtor do Form principal)
 QuestPDF.Settings.License = LicenseType.Community;
 
-string diretorioImagens = @"C:\Users\carlo\Downloads\Photos-1-001"; // Substitua pelo caminho real
-string caminhoSaidaPdf = @"C:\Users\carlo\Downloads\Tde-1-contabilidade.pdf"; // Substita pelo caminho real
+string diretorioImagens = @"diretorio de origem"; // Substitua pelo caminho real
+string caminhoSaidaPdf = @"Diretorio de destino"; // Substita pelo caminho real
 
 var geradorPdf = new GeradorPdfDesktop();
 
